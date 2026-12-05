@@ -15,24 +15,24 @@ Nobody has to do anything by hand.
 whether it is up to date.
 
 <!-- weekly-summary:start -->
-## This week in Sri Lanka (Sat 21 Nov – Fri 27 Nov)
+## This week in Sri Lanka (Sat 28 Nov – Fri 4 Dec)
 
-*Generated 2026-11-29 from the datasets below. Explore it all on the [dashboard](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app).*
+*Generated 2026-12-06 from the datasets below. Explore it all on the [dashboard](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app).*
 
 | | |
 |---|---|
-| 🌡️ Hottest | **Colombo**, 34.5 °C on Sun 22 Nov |
-| 🌙 Coolest night | **Nuwara Eliya**, 12.4 °C on Mon 23 Nov |
-| 🌧️ Wettest | **Gampaha**, 178 mm over the week (driest: Hambantota, 45 mm) |
-| 🌫️ Air quality | Worst **Gampaha** (average US AQI 84), cleanest Ampara (30) |
-| 🏞️ Rivers | Highest relative flow: **Deduru Oya** at 111 m³/s on Mon 23 Nov (7.2× its usual level) |
-| 🦟 Dengue | **1,240 cases** in week 40 (latest report), +2% on the week before; most in Colombo (251) |
-| ✈️ Tourism | **168,625** visitors in October 2026 (+2% on October 2025); 156,627 so far in November (to Sun 22 Nov) |
-| 💱 Rupee | **Rs 332.32** per US$ on Fri 27 Nov (-0.10% in a week) |
-| 📈 ASPI | **21,198** on Fri 27 Nov, -0.8% in a week |
+| 🌡️ Hottest | **Ratnapura**, 34.1 °C on Tue 1 Dec |
+| 🌙 Coolest night | **Nuwara Eliya**, 10.7 °C on Mon 30 Nov |
+| 🌧️ Wettest | **Batticaloa**, 101 mm over the week (driest: Kandy, 24 mm) |
+| 🌫️ Air quality | Worst **Kalutara** (average US AQI 80), cleanest Wellawaya (36) |
+| 🏞️ Rivers | Highest relative flow: **Deduru Oya** at 109 m³/s on Sat 28 Nov (7.0× its usual level) |
+| 🦟 Dengue | **2,364 cases** in week 47 (latest report), +25% on the week before; most in Colombo (578) |
+| ✈️ Tourism | **220,539** visitors in November 2026 (+4% on November 2025) |
+| 💱 Rupee | **Rs 332.75** per US$ on Fri 4 Dec (+0.13% in a week) |
+| 📈 ASPI | **21,106** on Fri 4 Dec, -0.4% in a week |
 | 🏦 Central Bank | Policy rate **9.00%**, inflation 8.3% (CCPI) |
 | ⛽ Petrol 92 | Rs 414/L, unchanged since Thu 1 Oct |
-| 🔮 Forecasts | Next-day max temperature off by **1.1 °C** on average over the last 30 days ([accuracy](FORECASTS.md)) |
+| 🔮 Forecasts | Next-day max temperature off by **1.0 °C** on average over the last 30 days ([accuracy](FORECASTS.md)) |
 <!-- weekly-summary:end -->
 
 ## Datasets
